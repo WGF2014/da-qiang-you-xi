@@ -8,3 +8,4 @@
 ## [打枪游戏1.0.6](https://da-qiang-you-xi-1-0-6.pages.dev/)
 ## [打枪游戏1.0.7](https://da-qiang-you-xi-1-0-7.pages.dev/)
 ## [打枪游戏1.0.8](https://da-qiang-you-xi-1-0-8.pages.dev/)
+## [打枪游戏1.0.9](https://da-qiang-you-xi-1-0-9.pages.dev/)
